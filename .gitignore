@@ -1,0 +1,9 @@
+runs/
+datasets/
+violations/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+models/*.engine
+models/*.onnx

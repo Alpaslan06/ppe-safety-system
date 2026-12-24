@@ -1,0 +1,16 @@
+dataset: "construction-ppe.yaml"
+base_model: "yolo26s.pt"
+save_dir: "models"
+
+train:
+  epochs: 50
+  imgsz: 720
+  batch : 16
+  patience: 10
+  device: 0
+
+inference:
+  conf: 0.55
+  iou: 0.50
+  tracker: "bytetrack.yaml"
+  violation_frames: 15 # bir kişi 15 kare üst üste baretsiz görülürse ihlal say

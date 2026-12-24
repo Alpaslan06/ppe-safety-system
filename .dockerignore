@@ -1,0 +1,15 @@
+# Eğitim ve geçici çıktı klasörleri (Konteyner içine kopyalanmasına gerek yok)
+runs/
+datasets/
+violations/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+.idea/
+.vscode/
+
+# TensorRT dönüşümü sırasındaki geçici ara ONNX dosyaları
+models/*.fp16.onnx
+models/*.int8.onnx

@@ -1,0 +1,10 @@
+ultralytics
+opencv-python-headless
+pyyaml
+numpy
+pillow
+streamlit
+fastapi
+uvicorn
+python-multipart
+grad-cam
