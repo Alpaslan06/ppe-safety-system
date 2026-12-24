@@ -8,3 +8,4 @@ fastapi
 uvicorn
 python-multipart
 grad-cam
+lap>=0.5.12
