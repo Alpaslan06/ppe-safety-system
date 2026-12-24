@@ -1,4 +1,3 @@
-Test Görseli: C:\Users\ALPASLAN\datasets\construction-ppe\images\train\source-012007571544d108ad62099e53b8a827.jpg
 ======================================================================================================================
 MODEL FORMATI        | BOYUT    | READ     | PREPROC   | INFERENCE  | POSTPROC  | TOPLAM    | FPS     | mAP50-95
 ======================================================================================================================
