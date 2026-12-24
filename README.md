@@ -2,7 +2,8 @@
 
 Şantiye ve endüstriyel sahalarda çalışanların kişisel koruyucu donanım (baret, yelek, eldiven, gözlük, bot) kullanımını gerçek zamanlı denetleyen bilgisayarlı görü projesi. 
 
-🔗 **[Canlı Demo (Streamlit Cloud)](#)** *(Link eklenecek)*
+🔗 🔗 **[Canlı Demo (Streamlit Cloud)](https://ppe-safety-xai.streamlit.app)**
+
 
 ## Projede Ne Yaptım?
 
